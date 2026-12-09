@@ -3,29 +3,26 @@
     "name": "comps-react",
     "app_group_name": "comps-react",
     "git_repo_url": "",
-    "online_version": "2026.11.22",
-    "build_version": "2026.11.22"
+    "online_version": "2026.12.9-1",
+    "build_version": "2026.12.9-1"
   },
   "version": {
     "plugin_ver": "4.3.20",
     "extract_mode": "build",
     "sub_app_name": "comps-react",
-    "sub_app_version": "2026.11.22",
+    "sub_app_version": "2026.12.9-1",
     "src_map": {
-      "webDirPath": "/comps-react/hel_dist",
-      "htmlIndexSrc": "/comps-react/hel_dist/index.html",
+      "webDirPath": "https://melt-js.github.io/comps-react/hel_dist",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-react/hel_dist/index.html",
       "extractMode": "all",
       "iframeSrc": "",
-      "chunkCssSrcList": [
-        "/comps-react/hel_dist/static/css/385.5a0c26a9.chunk.css",
-        "/comps-react/hel_dist/static/css/55.5a0c26a9.chunk.css"
-      ],
+      "chunkCssSrcList": [],
       "chunkJsSrcList": [
-        "/comps-react/hel_dist/static/js/runtime.b9b3f30f.js",
-        "/comps-react/hel_dist/static/js/vendor.c9f7f7d1.js",
-        "/comps-react/hel_dist/static/js/main.d0f8107c.js",
-        "/comps-react/hel_dist/static/js/385.d20c953d.chunk.js",
-        "/comps-react/hel_dist/static/js/55.6ebda6ff.chunk.js"
+        "https://melt-js.github.io/comps-react/hel_dist/static/js/runtime.dcc79c4b.js",
+        "https://melt-js.github.io/comps-react/hel_dist/static/js/vendor.38d06304.js",
+        "https://melt-js.github.io/comps-react/hel_dist/static/js/main.f49208ea.js",
+        "https://melt-js.github.io/comps-react/hel_dist/static/js/240.9784c04a.chunk.js",
+        "https://melt-js.github.io/comps-react/hel_dist/static/js/920.2661eb9d.chunk.js"
       ],
       "staticCssSrcList": [],
       "staticJsSrcList": [
@@ -53,7 +50,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react/hel_dist/static/js/runtime.b9b3f30f.js",
+            "src": "https://melt-js.github.io/comps-react/hel_dist/static/js/runtime.dcc79c4b.js",
             "defer": "defer"
           }
         },
@@ -61,7 +58,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react/hel_dist/static/js/vendor.c9f7f7d1.js",
+            "src": "https://melt-js.github.io/comps-react/hel_dist/static/js/vendor.38d06304.js",
             "defer": "defer"
           }
         },
@@ -69,20 +66,20 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react/hel_dist/static/js/main.d0f8107c.js",
+            "src": "https://melt-js.github.io/comps-react/hel_dist/static/js/main.f49208ea.js",
             "defer": "defer"
           }
         }
       ],
       "bodyAssetList": [],
       "otherSrcList": [
-        "/comps-react/hel_dist/asset-manifest.json",
-        "/comps-react/hel_dist/index.html",
-        "/comps-react/hel_dist/manifest.json",
-        "/comps-react/hel_dist/robots.txt",
-        "/comps-react/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg"
+        "https://melt-js.github.io/comps-react/hel_dist/asset-manifest.json",
+        "https://melt-js.github.io/comps-react/hel_dist/index.html",
+        "https://melt-js.github.io/comps-react/hel_dist/manifest.json",
+        "https://melt-js.github.io/comps-react/hel_dist/robots.txt",
+        "https://melt-js.github.io/comps-react/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg"
       ]
     },
-    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#000000\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><title>Remote React Comp</title><script src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script defer=\"defer\" src=\"/comps-react/hel_dist/static/js/runtime.b9b3f30f.js\"></script><script defer=\"defer\" src=\"/comps-react/hel_dist/static/js/vendor.c9f7f7d1.js\"></script><script defer=\"defer\" src=\"/comps-react/hel_dist/static/js/main.d0f8107c.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"theme-color\" content=\"#000000\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><title>Remote React Comp</title><script src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react/hel_dist/static/js/runtime.dcc79c4b.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react/hel_dist/static/js/vendor.38d06304.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react/hel_dist/static/js/main.f49208ea.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
   }
 }

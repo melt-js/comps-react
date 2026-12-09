@@ -1,18 +1,16 @@
 {
   "files": {
-    "main.js": "/comps-react/hel_dist/static/js/main.d0f8107c.js",
-    "runtime.js": "/comps-react/hel_dist/static/js/runtime.b9b3f30f.js",
-    "static/css/55.5a0c26a9.chunk.css": "/comps-react/hel_dist/static/css/55.5a0c26a9.chunk.css",
-    "static/js/55.6ebda6ff.chunk.js": "/comps-react/hel_dist/static/js/55.6ebda6ff.chunk.js",
-    "static/css/385.5a0c26a9.chunk.css": "/comps-react/hel_dist/static/css/385.5a0c26a9.chunk.css",
-    "static/js/385.d20c953d.chunk.js": "/comps-react/hel_dist/static/js/385.d20c953d.chunk.js",
-    "vendor.js": "/comps-react/hel_dist/static/js/vendor.c9f7f7d1.js",
-    "static/media/logo.svg": "/comps-react/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/comps-react/hel_dist/index.html"
+    "main.js": "https://melt-js.github.io/comps-react/hel_dist/static/js/main.f49208ea.js",
+    "runtime.js": "https://melt-js.github.io/comps-react/hel_dist/static/js/runtime.dcc79c4b.js",
+    "static/js/240.9784c04a.chunk.js": "https://melt-js.github.io/comps-react/hel_dist/static/js/240.9784c04a.chunk.js",
+    "static/js/920.2661eb9d.chunk.js": "https://melt-js.github.io/comps-react/hel_dist/static/js/920.2661eb9d.chunk.js",
+    "vendor.js": "https://melt-js.github.io/comps-react/hel_dist/static/js/vendor.38d06304.js",
+    "static/media/logo.svg": "https://melt-js.github.io/comps-react/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "https://melt-js.github.io/comps-react/hel_dist/index.html"
   },
   "entrypoints": [
-    "static/js/runtime.b9b3f30f.js",
-    "static/js/vendor.c9f7f7d1.js",
-    "static/js/main.d0f8107c.js"
+    "static/js/runtime.dcc79c4b.js",
+    "static/js/vendor.38d06304.js",
+    "static/js/main.f49208ea.js"
   ]
 }
